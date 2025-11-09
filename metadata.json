@@ -1,0 +1,5 @@
+{
+  "name": "BEMINE Fashion AI Photographer",
+  "description": "An AI-powered application to generate ultra-realistic fashion photos by compositing user-uploaded images for the model's face, clothing, accessories, and background.",
+  "requestFramePermissions": []
+}
